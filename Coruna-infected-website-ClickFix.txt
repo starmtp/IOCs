@@ -3,6 +3,7 @@ ddnchecf36.cc
 polygon-bor-rpc.publicnode.com
 polygon.drpc.org
 1rpc.io
-HKCU\Environment\BOOT HKCU\Software\Microsoft\Windows\CurrentVersion\Run\WinSessionCache
+HKCU\Environment\BOOT 
+HKCU\Software\Microsoft\Windows\CurrentVersion\Run\WinSessionCache
 8ada5bb4a872a299e258851d1ba1b8606edbdc7bda6945c477a5f3c97225ac16
 517ca9aadef567d4d10c3ae0c062d1344ac7cb910d85930a1d7ce2f99a9e6a62
